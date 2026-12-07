@@ -2,7 +2,7 @@
   "name": "numba_cuda_mlir",
   "package": "numba_cuda_mlir",
   "version": "1.0.0",
-  "title": "مكتبة numba_cuda_mlir — مكتبة numba_cuda_mlir للغة APL للغة APL",
+  "title": "مكتبة numba_cuda_mlir للغة APL",
   "description": "مكتبة numba_cuda_mlir للغة APL. كلمات عربية للغة APL تلف حزمة numba_cuda_mlir.",
   "entry": "numba_cuda_mlir_funcs.py",
   "license": "PSF-2.0",
