@@ -1,20 +1,20 @@
 {
-  "name": "numba_cuda_mlir",
-  "package": "numba_cuda_mlir",
-  "version": "1.0.0",
-  "title": "مكتبة numba_cuda_mlir للغة APL",
-  "description": "مكتبة numba_cuda_mlir للغة APL. كلمات عربية للغة APL تلف حزمة numba_cuda_mlir.",
-  "entry": "numba_cuda_mlir_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "numba_cuda_mlir"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "numba_cuda_mlir"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-numba_cuda_mlir"
+ "name": "numba_cuda_mlir",
+ "package": "numba_cuda_mlir",
+ "version": "1.0.0",
+ "title": "مكتبة numba_cuda_mlir للغة APL",
+ "description": "تجميع شيفرة بايثون لوحدات GPU بأسماء عربية: التحويلات على الشجرة والأنواع.",
+ "entry": "numba_cuda_mlir_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "numba_cuda_mlir"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "numba_cuda_mlir"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-numba_cuda_mlir"
 }
